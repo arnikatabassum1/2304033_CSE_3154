@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration - ETE, RUET</title>
+</head>
+<body>
+
+<form action="course-confirm.html" method="get">
+
+  <!-- Header -->
+  <p align="center"><i>"Heaven's Light is Our Guide"</i></p>
+  <h2 align="center">RAJSHAHI UNIVERSITY OF ENGINEERING &amp; TECHNOLOGY</h2>
+  <h3 align="center">Department of Electronics &amp; Telecommunication Engineering</h3>
+  <h3 align="center"><u>COURSE REGISTRATION FORM</u></h3>
+
+  <hr>
+
+  <!-- Part 1: Student details -->
+  <h4>PART 1 : STUDENT DETAILS</h4>
+
+  <table cellpadding="6" width="100%">
+    <tr>
+      <td><b>Name of Student</b></td>
+      <td colspan="3">
+        <input type="text" name="name" size="60" minlength="3" required
+               placeholder="Write your full name">
+      </td>
+    </tr>
+    <tr>
+      <td><b>Roll Number</b></td>
+      <td>
+        <input type="text" name="roll" pattern="[0-9]{7}" required
+               title="Roll number must be 7 digits" placeholder="2304XXX">
+      </td>
+      <td><b>Department</b></td>
+      <td>
+        <input type="text" name="dept" value="ETE" readonly>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Year / Semester</b></td>
+      <td>
+        <select name="semester" required>
+          <option value="">-- choose --</option>
+          <option>3rd Year Odd Semester</option>
+          <option>3rd Year Even Semester</option>
+        </select>
+      </td>
+      <td><b>Session</b></td>
+      <td>
+        <select name="session" required>
+          <option value="">-- choose --</option>
+          <option>2023-24</option>
+          <option>2024-25</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td><b>E-mail</b></td>
+      <td>
+        <input type="email" name="email" required placeholder="name@gmail.com">
+      </td>
+      <td><b>Phone</b></td>
+      <td>
+        <input type="tel" name="phone" pattern="01[3-9][0-9]{8}" required
+               title="Enter a valid 11-digit number" placeholder="01XXXXXXXXX">
+      </td>
+    </tr>
+    <tr>
+      <td><b>Hall</b></td>
+      <td>
+        <select name="hall">
+          <option value="">-- choose --</option>
+          <option>Shahid President Ziaur Rahman Hall</option>
+          <option>Shahid Lt. Selim Hall</option>
+          <option>Sher-e-Bangla A K Fazlul Huq Hall</option>
+          <option>Shahid Abdul Hamid Hall</option>
+          <option>Shahid Shahidul Islam Hall</option>
+          <option>Tin Shed Hall</option>
+          <option>Female Hall-1</option>
+          <option>Female Hall-2</option>
+          <option>Non-Resident</option>
+        </select>
+      </td>
+      <td><b>Date</b></td>
+      <td>
+        <input type="date" name="date" required>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Type</b></td>
+      <td colspan="3">
+        <label><input type="radio" name="type" value="Regular" required> Regular</label>
+        &nbsp;&nbsp;
+        <label><input type="radio" name="type" value="Backlog"> Backlog</label>
+        &nbsp;&nbsp;
+        <label><input type="radio" name="type" value="Improvement"> Improvement</label>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Part 2: Courses -->
+  <h4>PART 2 : COURSE LIST</h4>
+
+  <table border="1" cellpadding="6" cellspacing="0" width="100%">
+    <thead>
+      <tr>
+        <th width="10%">SL</th>
+        <th width="20%">CODE</th>
+        <th width="54%">COURSE NAME</th>
+        <th width="16%">CREDIT</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr><td colspan="4"><b><i>A. Theory Courses</i></b></td></tr>
+
+      <tr>
+        <td align="center">1</td><td align="center">ETE 3111</td>
+        <td>Digital Communication</td><td align="center">3.00</td>
+      </tr>
+      <tr>
+        <td align="center">2</td><td align="center">ETE 3113</td>
+        <td>Microwave Engineering</td><td align="center">3.00</td>
+      </tr>
+      <tr>
+        <td align="center">3</td><td align="center">ETE 3115</td>
+        <td>Numerical Methods in Engineering</td><td align="center">3.00</td>
+      </tr>
+      <tr>
+        <td align="center">4</td><td align="center">ETE 3117</td>
+        <td>Control System</td><td align="center">3.00</td>
+      </tr>
+      <tr>
+        <td align="center">5</td><td align="center">EEE 3153</td>
+        <td>Power System</td><td align="center">3.00</td>
+      </tr>
+
+      <tr><td colspan="4"><b><i>B. Sessional Courses</i></b></td></tr>
+
+      <tr>
+        <td align="center">6</td><td align="center">ETE 3112</td>
+        <td>Digital Communication Sessional</td><td align="center">0.75</td>
+      </tr>
+      <tr>
+        <td align="center">7</td><td align="center">ETE 3114</td>
+        <td>Microwave Engineering Sessional</td><td align="center">0.75</td>
+      </tr>
+      <tr>
+        <td align="center">8</td><td align="center">ETE 3116</td>
+        <td>Numerical Methods Sessional</td><td align="center">0.75</td>
+      </tr>
+      <tr>
+        <td align="center">9</td><td align="center">ETE 3118</td>
+        <td>Control System Sessional</td><td align="center">0.75</td>
+      </tr>
+      <tr>
+        <td align="center">10</td><td align="center">EEE 3154</td>
+        <td>Power System Sessional</td><td align="center">0.75</td>
+      </tr>
+      <tr>
+        <td align="center">11</td><td align="center">CSE 3154</td>
+        <td>Web Programming Sessional</td><td align="center">1.50</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="3" align="right"><b>Total Courses</b></td>
+        <td align="center"><b>11</b></td>
+      </tr>
+      <tr>
+        <td colspan="3" align="right"><b>Total Credit</b></td>
+        <td align="center"><b>20.25</b></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- Part 3: Adviser -->
+  <h4>PART 3 : ADVISER'S REMARKS</h4>
+  <textarea name="remarks" rows="4" cols="80" placeholder="Remarks (if any)"></textarea>
+
+  <br><br><br><br>
+
+  <!-- Signatures -->
+  <table width="100%">
+    <tr align="center">
+      <td>-------------------------<br>Student's Signature</td>
+      <td>-------------------------<br>Adviser's Signature</td>
+      <td>-------------------------<br>Head of the Department</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Buttons -->
+  <p align="center">
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </p>
+
+</form>
+
+</body>
+</html>
